@@ -22,3 +22,6 @@ Thumbs.db
 
 .gitattributes text eol=lf
 .gitignore     text eol=lf
+
+git add .gitignore
+git commit -m "init: upload MR-TADF with MTL-VAE code"
