@@ -1,0 +1,27 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 模型/大文件（如果这些要上传就删掉对应行）
+*.pkl
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+.gitattributes text eol=lf
+.gitignore     text eol=lf
+
+git add .gitignore
+git commit -m "init: upload MR-TADF with MTL-VAE code"
